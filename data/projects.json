@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Portal de clientes",
+    "status": "En curso",
+    "priority": "Alta",
+    "lastChange": "2026-04-01",
+    "owner": "Marta",
+    "description": "Rediseño del onboarding y mejoras de visibilidad para cuentas enterprise."
+  },
+  {
+    "name": "OpenClaw Ops",
+    "status": "En revisión",
+    "priority": "Media",
+    "lastChange": "2026-03-31",
+    "owner": "Carlos",
+    "description": "Ajustes de documentación operativa y checklist de despliegue."
+  },
+  {
+    "name": "Analytics API",
+    "status": "Bloqueado",
+    "priority": "Alta",
+    "lastChange": "2026-02-20",
+    "owner": "Lucía",
+    "description": "Pendiente de definición final de permisos y contrato de eventos."
+  },
+  {
+    "name": "Mobile Refresh",
+    "status": "Planificado",
+    "priority": "Media",
+    "lastChange": "2026-04-02",
+    "owner": "Diego",
+    "description": "Preparación de nueva capa visual y backlog del siguiente trimestre."
+  },
+  {
+    "name": "Billing Sync",
+    "status": "Completado",
+    "priority": "Baja",
+    "lastChange": "2026-03-25",
+    "owner": "Ana",
+    "description": "Sincronización estable entre facturación y reporting interno."
+  },
+  {
+    "name": "Support Console",
+    "status": "En curso",
+    "priority": "Alta",
+    "lastChange": "2026-04-03",
+    "owner": "Iván",
+    "description": "Unificación de colas críticas y mejora de tiempos de respuesta del equipo."
+  }
+]

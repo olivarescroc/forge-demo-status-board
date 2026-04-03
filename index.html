@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forge Demo Status Board</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Forge Demo</p>
+          <h1>Status Board</h1>
+          <p class="hero-copy">
+            Vista rápida del estado de proyectos con foco en claridad, prioridad y responsables.
+          </p>
+        </div>
+        <div class="hero-badge">
+          <span>SPA estática</span>
+          <strong>Sin dependencias</strong>
+        </div>
+      </header>
+
+      <main>
+        <section class="toolbar card">
+          <div class="controls-grid">
+            <div class="control-block search-block">
+              <label for="search-input">Buscar</label>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Nombre, responsable o descripción"
+                aria-label="Buscar por nombre, responsable o descripción"
+              />
+            </div>
+            <div class="control-block">
+              <label for="status-filter">Filtrar por estado</label>
+              <select id="status-filter" aria-label="Filtrar proyectos por estado">
+                <option value="all">Todos</option>
+              </select>
+            </div>
+            <label class="toggle-card" for="critical-toggle">
+              <input id="critical-toggle" type="checkbox" />
+              <span>Solo críticos</span>
+              <small>Prioridad Alta o estado Bloqueado</small>
+            </label>
+          </div>
+          <div class="legend" id="summary"></div>
+        </section>
+
+        <section id="projects-grid" class="projects-grid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="project-card-template">
+      <article class="project-card card">
+        <div class="card-head">
+          <div>
+            <p class="project-kicker">Proyecto</p>
+            <h2 class="project-name"></h2>
+          </div>
+          <div class="badge-stack">
+            <span class="stale-pill" hidden>Sin movimiento</span>
+            <span class="status-pill"></span>
+          </div>
+        </div>
+        <div class="meta-grid">
+          <div>
+            <span class="meta-label">Prioridad</span>
+            <strong class="project-priority"></strong>
+          </div>
+          <div>
+            <span class="meta-label">Último cambio</span>
+            <strong class="project-updated"></strong>
+          </div>
+          <div>
+            <span class="meta-label">Responsable</span>
+            <strong class="project-owner"></strong>
+          </div>
+        </div>
+        <p class="project-description"></p>
+      </article>
+    </template>
+
+    <script src="src/app.js" defer></script>
+  </body>
+</html>
